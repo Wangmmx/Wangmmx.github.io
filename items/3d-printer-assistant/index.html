@@ -24,7 +24,8 @@
   <script src="/assets/js/home.js?v=20261203-jekyll-editor-entry" defer></script>
   
   <link rel="stylesheet" href="/assets/css/content.css?v=20261203-jekyll-editor-entry">
-  <link rel="stylesheet" href="/assets/css/project-detail.css">
+  <link rel="stylesheet" href="/assets/css/project-detail.css?v=20261207-image-detail">
+  <script src="/assets/js/project-images.js?v=20261207-image-detail" defer></script>
   
   <link rel="alternate" type="application/atom+xml" title="Wangmmx 的记录" href="/feed.xml">
   <link rel="canonical" href="https://wangmmx.github.io/items/3d-printer-assistant/">
@@ -123,7 +124,10 @@
     <section class="project-detail-preview" aria-labelledby="project-preview-heading">
       <h2 id="project-preview-heading">项目预览</h2>
       
-      <p class="project-detail-placeholder">预览图待补充</p>
+      <a class="project-image-link" href="/assets/images/projects/3d-printer-assistant/01-3d-printer-assistant-preview.png" data-project-image data-image-caption="3D 打印助手首页：左侧是打印配置，右侧是比例双向换算和模型三轴尺寸" aria-label="查看原图：3D 打印助手首页：左侧是打印配置，右侧是比例双向换算和模型三轴尺寸" aria-haspopup="dialog">
+        <span class="project-image-window"><img src="/assets/images/projects/3d-printer-assistant/01-3d-printer-assistant-preview.png" alt="3D 打印助手首页：左侧是打印配置，右侧是比例双向换算和模型三轴尺寸" decoding="async"></span>
+        <span class="project-image-hint">查看原图 ↗</span>
+      </a>
       
     </section>
   </div>
@@ -131,14 +135,35 @@
   <section class="project-detail-section" aria-labelledby="project-intro-heading">
     <h2 id="project-intro-heading">项目介绍</h2>
     
-    <p class="project-detail-note">详细介绍待补充。</p>
+    <div class="prose"><p>做微缩模型时，我经常要先算“实物缩小后有多大”，再想“这个尺寸该用什么参数打印”。我把这两步放进了同一个网页工具里。</p>
+
+<p>以一扇 2 米高的门为例，按 1:64 缩小后，模型高度是 31.25 毫米。如果手头已经有一个模型，也可以反过来用微缩尺寸推算实物尺寸。确定模型的三轴尺寸后，选好机型、喷嘴和耗材，就能生成一份打印参数表，供切片时参考。</p>
+
+<h3 id="操作示例做一扇-164-的微缩门">操作示例：做一扇 1:64 的微缩门</h3>
+
+<ol>
+  <li><strong>换算模型高度。</strong> 展开“协助比例双向换算”，选择“真实尺寸 → 微缩尺寸”，输入 <strong>2 m</strong>，比例选 <strong>1:64</strong>。结果卡片显示 <strong>3.13 cm</strong>，下方同时给出 <strong>31.25 mm</strong>。</li>
+  <li><strong>生成打印参数。</strong> 以宽 0.9 米、高 2 米、厚 4 厘米的门为例，按相同比例缩小后，将模型尺寸填写为 <strong>14.06 × 31.25 × 0.63 mm</strong>。选择 <strong>拓竹 A1 mini</strong>、<strong>0.4 mm 喷嘴</strong>和 <strong>PLA Basic</strong>，点击“提交”，即可对照参考值与推荐值。本次示例的层高参考值为 <strong>0.20 mm</strong>，推荐值为 <strong>0.12 mm</strong>。</li>
+  <li><strong>查看完整参数表。</strong> 本次配置生成 <strong>51 项参数</strong>，分为质量与几何、强度与填充、支撑与贴床、耗材与温控四组。展开各分组查看结果，也可以保存为 PNG 图片，方便留档或分享。</li>
+</ol>
+</div>
     
   </section>
 
   <section class="project-detail-section" aria-labelledby="project-highlights-heading">
     <h2 id="project-highlights-heading">项目亮点</h2>
     
-    <p class="project-detail-note">亮点说明待补充。</p>
+    <ul class="project-detail-grid project-detail-highlights">
+      
+      <li><h3>微缩比例双向换算</h3><p>支持 1:12、1:24、1:64 等常见比例，可输入毫米、厘米或米，在真实尺寸与微缩尺寸之间双向换算。</p></li>
+      
+      <li><h3>按打印条件推荐参数</h3><p>覆盖 16 款拓竹机型，单喷嘴模式支持 0.2、0.4、0.6 和 0.8 mm 口径；需要保留更多细节时，可以开启“精度优先”。</p></li>
+      
+      <li><h3>查看多喷头官方预设</h3><p>部分机型支持查看 Bambu Studio 同口径喷嘴的 Standard 工艺预设，并打开对应的预设文件。</p></li>
+      
+      <li><h3>将参数表导出为 PNG</h3><p>把生成的参数表保存成图片，方便留档，或与一起制作模型的人分享。</p></li>
+      
+    </ul>
     
   </section>
 
@@ -146,7 +171,31 @@
     <h2 id="project-screenshots-heading">操作截图</h2>
     <div class="project-detail-grid">
       
-      <p class="project-detail-placeholder project-detail-screenshot-placeholder">截图待补充</p>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/3d-printer-assistant/02-scale-conversion-1-to-64.png" data-project-image data-image-caption="步骤 1：选择“真实尺寸 → 微缩尺寸”，输入 2 m、比例 1:64，结果为 3.13 cm，同时显示 31.25 mm。" aria-label="查看原图：输入真实高度 2 米，选择 1:64 后得到微缩高度 31.25 毫米" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/3d-printer-assistant/02-scale-conversion-1-to-64.png" alt="输入真实高度 2 米，选择 1:64 后得到微缩高度 31.25 毫米" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>步骤 1：选择“真实尺寸 → 微缩尺寸”，输入 2 m、比例 1:64，结果为 3.13 cm，同时显示 31.25 mm。</figcaption>
+      </figure>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/3d-printer-assistant/03-print-parameters-screenshot.png" data-project-image data-image-caption="步骤 2：填写模型尺寸 14.06 × 31.25 × 0.63 mm，选择拓竹 A1 mini、0.4 mm 喷嘴和 PLA Basic。质量／几何中，层高参考值为 0.20 mm，本次推荐值为 0.12 mm。" aria-label="查看原图：A1 mini、0.4 毫米喷嘴与 PLA Basic 生成的打印参数页，展开质量与几何分组" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/3d-printer-assistant/03-print-parameters-screenshot.png" alt="A1 mini、0.4 毫米喷嘴与 PLA Basic 生成的打印参数页，展开质量与几何分组" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>步骤 2：填写模型尺寸 14.06 × 31.25 × 0.63 mm，选择拓竹 A1 mini、0.4 mm 喷嘴和 PLA Basic。质量／几何中，层高参考值为 0.20 mm，本次推荐值为 0.12 mm。</figcaption>
+      </figure>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/3d-printer-assistant/04-print-parameters-full.png" data-project-image data-image-caption="步骤 3：查看本次示例的完整结果，共 51 项参数，分为四组，各项均列出参考值与推荐值。" aria-label="查看原图：质量与几何、强度与填充、支撑与贴床、耗材与温控四个分组全部展开的完整参数表" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/3d-printer-assistant/04-print-parameters-full.png" alt="质量与几何、强度与填充、支撑与贴床、耗材与温控四个分组全部展开的完整参数表" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>步骤 3：查看本次示例的完整结果，共 51 项参数，分为四组，各项均列出参考值与推荐值。</figcaption>
+      </figure>
+      
       
     </div>
   </section>
@@ -161,6 +210,28 @@
     
   </section>
 </article>
+
+
+<dialog class="project-image-viewer" id="project-image-viewer" aria-labelledby="project-image-viewer-title">
+  <div class="project-viewer-heading">
+    <div><h2 id="project-image-viewer-title">3D 打印助手 · 图片</h2><span class="project-viewer-counter" aria-live="polite"></span></div>
+    <button type="button" class="project-viewer-close" aria-label="关闭图片">×</button>
+  </div>
+  <div class="project-viewer-toolbar" role="group" aria-label="图片显示方式">
+    <button type="button" data-project-size="fit" aria-pressed="true">适应宽度</button>
+    <button type="button" data-project-size="original" aria-pressed="false">原图尺寸</button>
+    <span>长图可上下滚动查看</span>
+  </div>
+  <div class="project-viewer-canvas" tabindex="0" aria-label="图片内容，可滚动查看">
+    <img class="project-viewer-image" alt="">
+  </div>
+  <div class="project-viewer-footer">
+    <button type="button" data-project-step="-1" aria-label="上一张图片">←</button>
+    <p class="project-viewer-caption"></p>
+    <button type="button" data-project-step="1" aria-label="下一张图片">→</button>
+  </div>
+</dialog>
+
 </main>
     <footer class="content-footer">
   <span>© Wangmmx · 自己的一小块互联网 <span class="pixel-heart" aria-hidden="true">♥</span></span>

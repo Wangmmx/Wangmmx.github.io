@@ -24,7 +24,8 @@
   <script src="/assets/js/home.js?v=20261203-jekyll-editor-entry" defer></script>
   
   <link rel="stylesheet" href="/assets/css/content.css?v=20261203-jekyll-editor-entry">
-  <link rel="stylesheet" href="/assets/css/project-detail.css">
+  <link rel="stylesheet" href="/assets/css/project-detail.css?v=20261207-image-detail">
+  <script src="/assets/js/project-images.js?v=20261207-image-detail" defer></script>
   
   <link rel="alternate" type="application/atom+xml" title="Wangmmx 的记录" href="/feed.xml">
   <link rel="canonical" href="https://wangmmx.github.io/items/miniature-paint/">
@@ -131,14 +132,31 @@
   <section class="project-detail-section" aria-labelledby="project-intro-heading">
     <h2 id="project-intro-heading">项目介绍</h2>
     
-    <p class="project-detail-note">详细介绍待补充。</p>
+    <div class="prose"><p>Miniature Paint 是面向微缩模型玩家的网页涂装记录工具，当前以 Web MVP 的方式迭代。它希望把“这个模型做到哪一步了”“上次用了什么颜色”“手上还有哪些颜料”这些问题放到同一张工作台上处理。</p>
+
+<p>项目围绕全过程记录、颜料库存和规则化配色建议展开：从白模、底涂到细节与封漆，可以按步骤整理用色；颜料库记录品牌、色号、类型与库存；配色建议结合主色、强调色及风格，并提示现有库存是否具备对应色系。</p>
+
+<p>已有页面包括项目列表、项目详情、新增步骤、颜料库和配色建议。这里介绍的是当前 MVP 的功能范围，不包含 AI 自动识别模型部位、一键上色效果模拟、社区或商城。</p>
+
+<p>项目仍在持续迭代，公开体验地址和页面截图待补充。</p>
+</div>
     
   </section>
 
   <section class="project-detail-section" aria-labelledby="project-highlights-heading">
     <h2 id="project-highlights-heading">项目亮点</h2>
     
-    <p class="project-detail-note">亮点说明待补充。</p>
+    <ul class="project-detail-grid project-detail-highlights">
+      
+      <li><h3>涂装步骤时间线</h3><p>围绕白模、底涂、主色、细节和封漆记录制作过程，整理每一步的用色与下一步动作。</p></li>
+      
+      <li><h3>颜料库存可见</h3><p>在颜料库中整理品牌、色号、色系和颜料类型，并查看库存状态，减少重复购入与遗忘。</p></li>
+      
+      <li><h3>规则化配色建议</h3><p>根据模型主题、主色、强调色和风格给出基础建议，并结合已有颜料提示方案所需的库存情况。</p></li>
+      
+      <li><h3>项目与用色记录集中管理</h3><p>通过项目列表、项目详情、新增步骤、颜料库与配色建议页面，串联个人涂装记录工作流。</p></li>
+      
+    </ul>
     
   </section>
 
@@ -161,6 +179,8 @@
     
   </section>
 </article>
+
+
 </main>
     <footer class="content-footer">
   <span>© Wangmmx · 自己的一小块互联网 <span class="pixel-heart" aria-hidden="true">♥</span></span>

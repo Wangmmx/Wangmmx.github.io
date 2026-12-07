@@ -24,7 +24,8 @@
   <script src="/assets/js/home.js?v=20261203-jekyll-editor-entry" defer></script>
   
   <link rel="stylesheet" href="/assets/css/content.css?v=20261203-jekyll-editor-entry">
-  <link rel="stylesheet" href="/assets/css/project-detail.css">
+  <link rel="stylesheet" href="/assets/css/project-detail.css?v=20261207-image-detail">
+  <script src="/assets/js/project-images.js?v=20261207-image-detail" defer></script>
   
   <link rel="alternate" type="application/atom+xml" title="Wangmmx 的记录" href="/feed.xml">
   <link rel="canonical" href="https://wangmmx.github.io/items/cat-at-home/">
@@ -123,7 +124,10 @@
     <section class="project-detail-preview" aria-labelledby="project-preview-heading">
       <h2 id="project-preview-heading">项目预览</h2>
       
-      <p class="project-detail-placeholder">预览图待补充</p>
+      <a class="project-image-link" href="/assets/images/projects/cat-at-home/companion-home.jpg" data-project-image data-image-caption="回家有猫本地预览：手绘出租屋、猫咪和陪陪它入口" aria-label="查看原图：回家有猫本地预览：手绘出租屋、猫咪和陪陪它入口" aria-haspopup="dialog">
+        <span class="project-image-window"><img src="/assets/images/projects/cat-at-home/companion-home.jpg" alt="回家有猫本地预览：手绘出租屋、猫咪和陪陪它入口" decoding="async"></span>
+        <span class="project-image-hint">查看原图 ↗</span>
+      </a>
       
     </section>
   </div>
@@ -131,14 +135,31 @@
   <section class="project-detail-section" aria-labelledby="project-intro-heading">
     <h2 id="project-intro-heading">项目介绍</h2>
     
-    <p class="project-detail-note">详细介绍待补充。</p>
+    <div class="prose"><p>回家有猫是一款以现代出租屋为背景的猫咪陪伴微信小游戏。你有你的一天，它也有它的故事：下班回到房间，摸摸猫、陪它玩一会儿，或翻开手账，看看这个小家留下了什么新片段。</p>
+
+<p>场景由原生 Canvas 绘制，采用本地中文手写字体、粗黑笔触和纸张色按钮。房间的小窗连接后院，十二款猫咪可以领养和取名，手账、小物故事与猫咪资料组成了日常探索的内容。</p>
+
+<p>互动集中在一个“陪陪它”入口里，可以摸摸头、逗猫棒或喂罐头；直接点猫咪也能摸摸。不以养大或每日打卡为目标，也不会因离开、漏喂而设置饥饿、生病或死亡惩罚。</p>
+
+<p>项目已经提供小游戏入口、云存档逻辑和独立本地试养。实际微信云环境联调与真机验证尚未完成，访客、更多动作和家具摆放仍是待实现内容。本页图片来自仓库现有的本地界面预览，不代表微信真机截图；公开体验链接或二维码待补充。</p>
+</div>
     
   </section>
 
   <section class="project-detail-section" aria-labelledby="project-highlights-heading">
     <h2 id="project-highlights-heading">项目亮点</h2>
     
-    <p class="project-detail-note">亮点说明待补充。</p>
+    <ul class="project-detail-grid project-detail-highlights">
+      
+      <li><h3>出租屋与后院之间的日常</h3><p>以现代出租屋和粗黑笔触的手绘界面呈现场景，点击小窗可在房间与后院之间切换。</p></li>
+      
+      <li><h3>轻量陪伴而非任务打卡</h3><p>点击猫咪可以摸摸头，“陪陪它”菜单提供摸摸头、逗猫棒和喂罐头，不设置饥饿、生病、死亡或漏喂惩罚。</p></li>
+      
+      <li><h3>十二款猫咪与手账故事</h3><p>支持领养、取名、查看猫咪资料，并通过分页手账和小物故事保存与猫相处的片段。</p></li>
+      
+      <li><h3>试养与云存档分开</h3><p>正式存档使用微信云开发，本地试养与云档隔离；云连接失败会明确提示，不静默覆盖云端记录。</p></li>
+      
+    </ul>
     
   </section>
 
@@ -146,7 +167,15 @@
     <h2 id="project-screenshots-heading">操作截图</h2>
     <div class="project-detail-grid">
       
-      <p class="project-detail-placeholder project-detail-screenshot-placeholder">截图待补充</p>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/cat-at-home/companion-menu.jpg" data-project-image data-image-caption="本地预览中的“陪陪它”菜单：摸摸头、逗猫棒、喂罐头。" aria-label="查看原图：回家有猫本地预览：摸摸头、逗猫棒和喂罐头的陪伴菜单" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/cat-at-home/companion-menu.jpg" alt="回家有猫本地预览：摸摸头、逗猫棒和喂罐头的陪伴菜单" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>本地预览中的“陪陪它”菜单：摸摸头、逗猫棒、喂罐头。</figcaption>
+      </figure>
+      
       
     </div>
   </section>
@@ -161,6 +190,28 @@
     
   </section>
 </article>
+
+
+<dialog class="project-image-viewer" id="project-image-viewer" aria-labelledby="project-image-viewer-title">
+  <div class="project-viewer-heading">
+    <div><h2 id="project-image-viewer-title">回家有猫 · 图片</h2><span class="project-viewer-counter" aria-live="polite"></span></div>
+    <button type="button" class="project-viewer-close" aria-label="关闭图片">×</button>
+  </div>
+  <div class="project-viewer-toolbar" role="group" aria-label="图片显示方式">
+    <button type="button" data-project-size="fit" aria-pressed="true">适应宽度</button>
+    <button type="button" data-project-size="original" aria-pressed="false">原图尺寸</button>
+    <span>长图可上下滚动查看</span>
+  </div>
+  <div class="project-viewer-canvas" tabindex="0" aria-label="图片内容，可滚动查看">
+    <img class="project-viewer-image" alt="">
+  </div>
+  <div class="project-viewer-footer">
+    <button type="button" data-project-step="-1" aria-label="上一张图片">←</button>
+    <p class="project-viewer-caption"></p>
+    <button type="button" data-project-step="1" aria-label="下一张图片">→</button>
+  </div>
+</dialog>
+
 </main>
     <footer class="content-footer">
   <span>© Wangmmx · 自己的一小块互联网 <span class="pixel-heart" aria-hidden="true">♥</span></span>

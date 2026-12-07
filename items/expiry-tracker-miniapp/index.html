@@ -24,7 +24,8 @@
   <script src="/assets/js/home.js?v=20261203-jekyll-editor-entry" defer></script>
   
   <link rel="stylesheet" href="/assets/css/content.css?v=20261203-jekyll-editor-entry">
-  <link rel="stylesheet" href="/assets/css/project-detail.css">
+  <link rel="stylesheet" href="/assets/css/project-detail.css?v=20261207-image-detail">
+  <script src="/assets/js/project-images.js?v=20261207-image-detail" defer></script>
   
   <link rel="alternate" type="application/atom+xml" title="Wangmmx 的记录" href="/feed.xml">
   <link rel="canonical" href="https://wangmmx.github.io/items/expiry-tracker-miniapp/">
@@ -123,7 +124,10 @@
     <section class="project-detail-preview" aria-labelledby="project-preview-heading">
       <h2 id="project-preview-heading">项目预览</h2>
       
-      <p class="project-detail-placeholder">预览图待补充</p>
+      <a class="project-image-link" href="/assets/images/projects/expiry-tracker-miniapp/01-home.png" data-project-image data-image-caption="咔咔不过期首页：临期与已到期概览、惜物记录和最近登记" aria-label="查看原图：咔咔不过期首页：临期与已到期概览、惜物记录和最近登记" aria-haspopup="dialog">
+        <span class="project-image-window"><img src="/assets/images/projects/expiry-tracker-miniapp/01-home.png" alt="咔咔不过期首页：临期与已到期概览、惜物记录和最近登记" decoding="async"></span>
+        <span class="project-image-hint">查看原图 ↗</span>
+      </a>
       
     </section>
   </div>
@@ -131,14 +135,31 @@
   <section class="project-detail-section" aria-labelledby="project-intro-heading">
     <h2 id="project-intro-heading">项目介绍</h2>
     
-    <p class="project-detail-note">详细介绍待补充。</p>
+    <div class="prose"><p>咔咔不过期是一款记录日常物品到期时间的微信小程序，围绕“到期这件事，咔咔帮你记”展开。食物饮料、护肤美妆、药品和其他日用品都可以记录，奶油色猫咪“咔咔”负责陪伴这段整理过程。</p>
+
+<p>除了直接填写到期日，还可以记录生产日期与保质期，并维护数量和不同批次／口味。首页、物品列表和设置构成主要使用路径，物品状态会按日期自动更新，便于查看临期、过期或已经使用的记录。</p>
+
+<p>整理时可以批量选择、标记已用、恢复提醒或清理过期物品；设置页提供文本清单导出与订阅消息链路测试。数据按用户存入云数据库，新用户从空列表开始。</p>
+
+<p>提醒使用微信订阅消息，不是系统级通知。药品分类只记录到期时间，不提供用药建议。公开体验入口待补充。</p>
+</div>
     
   </section>
 
   <section class="project-detail-section" aria-labelledby="project-highlights-heading">
     <h2 id="project-highlights-heading">项目亮点</h2>
     
-    <p class="project-detail-note">亮点说明待补充。</p>
+    <ul class="project-detail-grid project-detail-highlights">
+      
+      <li><h3>多种日期与批次记录</h3><p>支持生产日期、保质期、到期日、数量和批次／口味，保质期单位可选择天、月或年。</p></li>
+      
+      <li><h3>到期状态自动计算</h3><p>根据记录计算正常、即将到期、已过期和已用状态，帮助识别需要优先处理的物品。</p></li>
+      
+      <li><h3>批量整理与数量管理</h3><p>支持批量选择、标记已用、恢复提醒、清理过期物品以及数量减一，减少重复录入与整理操作。</p></li>
+      
+      <li><h3>订阅提醒与清单导出</h3><p>使用微信订阅消息提供临期提醒，按用户保存云端物品记录，并支持导出文本清单。</p></li>
+      
+    </ul>
     
   </section>
 
@@ -146,7 +167,47 @@
     <h2 id="project-screenshots-heading">操作截图</h2>
     <div class="project-detail-grid">
       
-      <p class="project-detail-placeholder project-detail-screenshot-placeholder">截图待补充</p>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/expiry-tracker-miniapp/02-add-item.png" data-project-image data-image-caption="登记物品：填写名称、数量、生产日期、保质期或到期日，并设置微信提醒的提前天数。" aria-label="查看原图：记下一件页面：物品名称、数量、日期及微信提醒设置" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/expiry-tracker-miniapp/02-add-item.png" alt="记下一件页面：物品名称、数量、日期及微信提醒设置" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>登记物品：填写名称、数量、生产日期、保质期或到期日，并设置微信提醒的提前天数。</figcaption>
+      </figure>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/expiry-tracker-miniapp/03-warehouse.png" data-project-image data-image-caption="仓库清单：按名称、分类或备注搜索，结合状态与类别筛选，查看到期情况、数量和批次，并进入快速处理。" aria-label="查看原图：咔咔的仓库：搜索、状态与分类筛选以及物品清单" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/expiry-tracker-miniapp/03-warehouse.png" alt="咔咔的仓库：搜索、状态与分类筛选以及物品清单" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>仓库清单：按名称、分类或备注搜索，结合状态与类别筛选，查看到期情况、数量和批次，并进入快速处理。</figcaption>
+      </figure>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/expiry-tracker-miniapp/04-processed-items.png" data-project-image data-image-caption="已处理记录：区分已用完和过期已丢弃的物品，回看每件物品的处理状态。" aria-label="查看原图：仓库的已处理记录：已用完与过期已丢弃的物品" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/expiry-tracker-miniapp/04-processed-items.png" alt="仓库的已处理记录：已用完与过期已丢弃的物品" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>已处理记录：区分已用完和过期已丢弃的物品，回看每件物品的处理状态。</figcaption>
+      </figure>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/expiry-tracker-miniapp/05-batch-entry.png" data-project-image data-image-caption="一次记多件：可按行输入物品，也可填写一段描述；页面提供识别入口，确认后再登记到仓库。" aria-label="查看原图：一次记多件页面：物品描述输入框和识别及登记入口" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/expiry-tracker-miniapp/05-batch-entry.png" alt="一次记多件页面：物品描述输入框和识别及登记入口" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>一次记多件：可按行输入物品，也可填写一段描述；页面提供识别入口，确认后再登记到仓库。</figcaption>
+      </figure>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/expiry-tracker-miniapp/06-settings.png" data-project-image data-image-caption="设置：调整默认提醒天数，并查看文本清单导出、测试提醒发送和数据管理等工具。" aria-label="查看原图：设置页面：物品数量、默认提醒和清单导出等工具" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/expiry-tracker-miniapp/06-settings.png" alt="设置页面：物品数量、默认提醒和清单导出等工具" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>设置：调整默认提醒天数，并查看文本清单导出、测试提醒发送和数据管理等工具。</figcaption>
+      </figure>
+      
       
     </div>
   </section>
@@ -161,6 +222,28 @@
     
   </section>
 </article>
+
+
+<dialog class="project-image-viewer" id="project-image-viewer" aria-labelledby="project-image-viewer-title">
+  <div class="project-viewer-heading">
+    <div><h2 id="project-image-viewer-title">咔咔不过期 · 图片</h2><span class="project-viewer-counter" aria-live="polite"></span></div>
+    <button type="button" class="project-viewer-close" aria-label="关闭图片">×</button>
+  </div>
+  <div class="project-viewer-toolbar" role="group" aria-label="图片显示方式">
+    <button type="button" data-project-size="fit" aria-pressed="true">适应宽度</button>
+    <button type="button" data-project-size="original" aria-pressed="false">原图尺寸</button>
+    <span>长图可上下滚动查看</span>
+  </div>
+  <div class="project-viewer-canvas" tabindex="0" aria-label="图片内容，可滚动查看">
+    <img class="project-viewer-image" alt="">
+  </div>
+  <div class="project-viewer-footer">
+    <button type="button" data-project-step="-1" aria-label="上一张图片">←</button>
+    <p class="project-viewer-caption"></p>
+    <button type="button" data-project-step="1" aria-label="下一张图片">→</button>
+  </div>
+</dialog>
+
 </main>
     <footer class="content-footer">
   <span>© Wangmmx · 自己的一小块互联网 <span class="pixel-heart" aria-hidden="true">♥</span></span>

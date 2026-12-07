@@ -24,7 +24,8 @@
   <script src="/assets/js/home.js?v=20261203-jekyll-editor-entry" defer></script>
   
   <link rel="stylesheet" href="/assets/css/content.css?v=20261203-jekyll-editor-entry">
-  <link rel="stylesheet" href="/assets/css/project-detail.css">
+  <link rel="stylesheet" href="/assets/css/project-detail.css?v=20261207-image-detail">
+  <script src="/assets/js/project-images.js?v=20261207-image-detail" defer></script>
   
   <link rel="alternate" type="application/atom+xml" title="Wangmmx 的记录" href="/feed.xml">
   <link rel="canonical" href="https://wangmmx.github.io/items/maple-story-miniapp/">
@@ -123,7 +124,10 @@
     <section class="project-detail-preview" aria-labelledby="project-preview-heading">
       <h2 id="project-preview-heading">项目预览</h2>
       
-      <p class="project-detail-placeholder">预览图待补充</p>
+      <a class="project-image-link" href="/assets/images/projects/maple-story-miniapp/01-home.png" data-project-image data-image-caption="冒险口袋首页：国服怀旧服数据源、全局搜索、十二宫格图鉴入口及公告与攻略" aria-label="查看原图：冒险口袋首页：国服怀旧服数据源、全局搜索、十二宫格图鉴入口及公告与攻略" aria-haspopup="dialog">
+        <span class="project-image-window"><img src="/assets/images/projects/maple-story-miniapp/01-home.png" alt="冒险口袋首页：国服怀旧服数据源、全局搜索、十二宫格图鉴入口及公告与攻略" decoding="async"></span>
+        <span class="project-image-hint">查看原图 ↗</span>
+      </a>
       
     </section>
   </div>
@@ -131,14 +135,31 @@
   <section class="project-detail-section" aria-labelledby="project-intro-heading">
     <h2 id="project-intro-heading">项目介绍</h2>
     
-    <p class="project-detail-note">详细介绍待补充。</p>
+    <div class="prose"><p>冒险口袋是面向《冒险岛》怀旧服玩家的微信小程序资料站。它把分散的游戏资料与攻略内容集中起来，让查怪物、装备、道具、任务或地图时有一个统一入口。</p>
+
+<p>首页采用十二宫格组织常用功能，配合全局搜索与数据源切换，支持按不同资料模块继续查看详情。除图鉴外，还提供公告动态、游戏攻略、常见问题、金币汇率和意见反馈等入口。</p>
+
+<p>项目使用原生微信小程序和分包组织页面。游戏资料以本地静态数据为主，文章、图片和反馈通过云开发维护；管理员可以录入、编辑和发布富文本内容。</p>
+
+<p>目前以微信开发者工具调试为主，金币汇率的真实数据链路仍需进一步完善。公开体验链接和二维码待补充。</p>
+</div>
     
   </section>
 
   <section class="project-detail-section" aria-labelledby="project-highlights-heading">
     <h2 id="project-highlights-heading">项目亮点</h2>
     
-    <p class="project-detail-note">亮点说明待补充。</p>
+    <ul class="project-detail-grid project-detail-highlights">
+      
+      <li><h3>常用游戏资料集中查阅</h3><p>通过首页十二宫格进入怪物、装备、道具、任务、职业、地图、NPC、宠物和外观等资料模块。</p></li>
+      
+      <li><h3>全局搜索与数据源切换</h3><p>提供跨模块资料检索和数据版本切换，默认使用国服怀旧服数据源。</p></li>
+      
+      <li><h3>攻略与公告内容管理</h3><p>公告动态、游戏攻略和常见问题支持列表与详情展示，管理端可编辑富文本并上传文章图片。</p></li>
+      
+      <li><h3>静态资料与云端内容分工</h3><p>游戏资料以本地静态数据为主，并按内容分包；文章与意见反馈使用微信云开发管理。</p></li>
+      
+    </ul>
     
   </section>
 
@@ -146,7 +167,79 @@
     <h2 id="project-screenshots-heading">操作截图</h2>
     <div class="project-detail-grid">
       
-      <p class="project-detail-placeholder project-detail-screenshot-placeholder">截图待补充</p>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/maple-story-miniapp/02-monster-list.png" data-project-image data-image-caption="怪物图鉴：按等级区间筛选，查看怪物名称、等级、经验与 HP。" aria-label="查看原图：怪物图鉴的等级筛选与怪物列表" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/maple-story-miniapp/02-monster-list.png" alt="怪物图鉴的等级筛选与怪物列表" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>怪物图鉴：按等级区间筛选，查看怪物名称、等级、经验与 HP。</figcaption>
+      </figure>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/maple-story-miniapp/03-snail-stats.png" data-project-image data-image-caption="怪物属性：以蜗牛为例，集中查看等级、经验、HP、攻击力、防御力等资料。" aria-label="查看原图：蜗牛详情的属性标签页与基础属性表" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/maple-story-miniapp/03-snail-stats.png" alt="蜗牛详情的属性标签页与基础属性表" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>怪物属性：以蜗牛为例，集中查看等级、经验、HP、攻击力、防御力等资料。</figcaption>
+      </figure>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/maple-story-miniapp/04-snail-drops.png" data-project-image data-image-caption="怪物掉落：按装备、消耗品与其他分类查看道具及标注的掉落概率。" aria-label="查看原图：蜗牛详情的掉落标签页，按装备、消耗品与其他分类展示" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/maple-story-miniapp/04-snail-drops.png" alt="蜗牛详情的掉落标签页，按装备、消耗品与其他分类展示" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>怪物掉落：按装备、消耗品与其他分类查看道具及标注的掉落概率。</figcaption>
+      </figure>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/maple-story-miniapp/05-snail-maps.png" data-project-image data-image-caption="出没地图：按区域查看怪物分布，列表展示地图名称与数量，并提供详情入口。" aria-label="查看原图：蜗牛的出没地图列表，按区域分组并显示地图中的数量" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/maple-story-miniapp/05-snail-maps.png" alt="蜗牛的出没地图列表，按区域分组并显示地图中的数量" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>出没地图：按区域查看怪物分布，列表展示地图名称与数量，并提供详情入口。</figcaption>
+      </figure>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/maple-story-miniapp/06-map-detail.png" data-project-image data-image-caption="地图详情：查看所属区域、怪物种类、NPC 数量和场景类型。" aria-label="查看原图：蜗牛打猎场 I 的地图详情及基础信息" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/maple-story-miniapp/06-map-detail.png" alt="蜗牛打猎场 I 的地图详情及基础信息" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>地图详情：查看所属区域、怪物种类、NPC 数量和场景类型。</figcaption>
+      </figure>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/maple-story-miniapp/07-snail-quests.png" data-project-image data-image-caption="相关任务：查看关联任务、任务角色和需求数量。" aria-label="查看原图：蜗牛详情的任务标签页及相关任务列表" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/maple-story-miniapp/07-snail-quests.png" alt="蜗牛详情的任务标签页及相关任务列表" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>相关任务：查看关联任务、任务角色和需求数量。</figcaption>
+      </figure>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/maple-story-miniapp/08-gold-rate.png" data-project-image data-image-caption="金币汇率：展示计算规则、各服务器当前值与均价，以及统一更新时间；数值为截图所示。" aria-label="查看原图：金币汇率页面的计算规则、各服务器当前值、均价与更新时间" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/maple-story-miniapp/08-gold-rate.png" alt="金币汇率页面的计算规则、各服务器当前值、均价与更新时间" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>金币汇率：展示计算规则、各服务器当前值与均价，以及统一更新时间；数值为截图所示。</figcaption>
+      </figure>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/maple-story-miniapp/09-map-list.png" data-project-image data-image-caption="地图图鉴：按区域筛选，结合缩略图、怪物种类与 NPC 数量查找地图。" aria-label="查看原图：地图图鉴的区域筛选、地图缩略图与地图列表" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/maple-story-miniapp/09-map-list.png" alt="地图图鉴的区域筛选、地图缩略图与地图列表" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>地图图鉴：按区域筛选，结合缩略图、怪物种类与 NPC 数量查找地图。</figcaption>
+      </figure>
+      
+      <figure>
+        <a class="project-image-link" href="/assets/images/projects/maple-story-miniapp/10-guide.png" data-project-image data-image-caption="游戏攻略：以月妙组队任务为例，展示正文、步骤说明与配图。" aria-label="查看原图：游戏攻略详情页，展示月妙组队任务的图文说明" aria-haspopup="dialog">
+          <span class="project-image-window"><img src="/assets/images/projects/maple-story-miniapp/10-guide.png" alt="游戏攻略详情页，展示月妙组队任务的图文说明" loading="lazy" decoding="async"></span>
+          <span class="project-image-hint">查看原图 ↗</span>
+        </a>
+        <figcaption>游戏攻略：以月妙组队任务为例，展示正文、步骤说明与配图。</figcaption>
+      </figure>
+      
       
     </div>
   </section>
@@ -161,6 +254,28 @@
     
   </section>
 </article>
+
+
+<dialog class="project-image-viewer" id="project-image-viewer" aria-labelledby="project-image-viewer-title">
+  <div class="project-viewer-heading">
+    <div><h2 id="project-image-viewer-title">冒险口袋 · 图片</h2><span class="project-viewer-counter" aria-live="polite"></span></div>
+    <button type="button" class="project-viewer-close" aria-label="关闭图片">×</button>
+  </div>
+  <div class="project-viewer-toolbar" role="group" aria-label="图片显示方式">
+    <button type="button" data-project-size="fit" aria-pressed="true">适应宽度</button>
+    <button type="button" data-project-size="original" aria-pressed="false">原图尺寸</button>
+    <span>长图可上下滚动查看</span>
+  </div>
+  <div class="project-viewer-canvas" tabindex="0" aria-label="图片内容，可滚动查看">
+    <img class="project-viewer-image" alt="">
+  </div>
+  <div class="project-viewer-footer">
+    <button type="button" data-project-step="-1" aria-label="上一张图片">←</button>
+    <p class="project-viewer-caption"></p>
+    <button type="button" data-project-step="1" aria-label="下一张图片">→</button>
+  </div>
+</dialog>
+
 </main>
     <footer class="content-footer">
   <span>© Wangmmx · 自己的一小块互联网 <span class="pixel-heart" aria-hidden="true">♥</span></span>
