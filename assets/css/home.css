@@ -965,3 +965,11 @@ html.gallery-modal-open { overflow:hidden; scrollbar-gutter:stable; }
 #wangmmx-home .gallery-card h3,
 #wangmmx-home .promotion-card h3 { color:var(--work-title); }
 #wangmmx-home .home-article-row h3 a:hover { color:var(--articles-color); }
+
+
+/* This entry is rendered only by the local writing preview. */
+#wangmmx-home .local-editor-link { display:inline-flex; align-items:center; gap:6px; padding:9px 12px; border-radius:7px; color:var(--accent); font-size:15px; font-weight:500; line-height:1.6; text-decoration:none; white-space:nowrap; }
+#wangmmx-home .local-editor-link:hover { background:var(--soft); }
+#wangmmx-home .local-editor-link:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+#wangmmx-home .local-editor-link span { font-size:12px; opacity:.7; }
+@media(max-width:650px) { #wangmmx-home .local-editor-link { font-size:13px; padding:8px 9px; } }
